@@ -1,0 +1,78 @@
+# Super Dev AI Agent - Environment Variables Template
+# Copy this file to .env and fill in your actual values
+
+# =============================================================================
+# AI SERVICE API KEYS (Required for MCP functionality)
+# =============================================================================
+
+# OpenAI (for o3 MCP server)
+OPENAI_API_KEY=your_openai_api_key_here
+
+# Google Gemini (for gemini-custom MCP server)
+GEMINI_API_KEY=your_gemini_api_key_here
+
+# Brave Search (for brave-search MCP server)
+BRAVE_API_KEY=your_brave_api_key_here
+
+# =============================================================================
+# DEVELOPMENT SERVICES (Optional but recommended)
+# =============================================================================
+
+# GitHub (for github MCP server and repository management)
+GITHUB_TOKEN=your_github_personal_access_token
+
+# Google Drive (for google-drive MCP server)
+GOOGLE_CLIENT_ID=your_google_client_id
+GOOGLE_CLIENT_SECRET=your_google_client_secret
+GOOGLE_PROJECT_ID=your_google_project_id
+
+# =============================================================================
+# DATABASE CONFIGURATION (Optional)
+# =============================================================================
+
+# Supabase (for supabase MCP server)
+SUPABASE_URL=your_supabase_project_url
+SUPABASE_ANON_KEY=your_supabase_anon_key
+SUPABASE_SECRET_KEY=your_supabase_secret_key
+
+# PostgreSQL (for postgres MCP server)
+POSTGRES_CONNECTION_STRING=postgresql://user:password@host:port/database
+
+# =============================================================================
+# COMMUNICATION SERVICES (Optional)
+# =============================================================================
+
+# Slack (for slack MCP server)
+SLACK_BOT_TOKEN=xoxb-your-slack-bot-token
+SLACK_APP_TOKEN=xapp-your-slack-app-token
+
+# =============================================================================
+# ADVANCED CONFIGURATION (Optional)
+# =============================================================================
+
+# OpenAI o3 Configuration
+REASONING_EFFORT=medium
+SEARCH_CONTEXT_SIZE=medium
+
+# Development Environment
+NODE_ENV=development
+DEBUG=true
+
+# =============================================================================
+# GETTING API KEYS - QUICK REFERENCE
+# =============================================================================
+
+# OpenAI: https://platform.openai.com/api-keys
+# Google AI Studio: https://aistudio.google.com/app/apikey
+# Brave Search: https://api.search.brave.com/app/keys
+# GitHub: Settings > Developer settings > Personal access tokens
+# Supabase: Project Settings > API Keys
+
+# =============================================================================
+# SECURITY NOTES
+# =============================================================================
+
+# 1. Never commit this file with real values to version control
+# 2. Add .env to your .gitignore file
+# 3. Rotate API keys regularly for security
+# 4. Use environment-specific configurations for different deployments

@@ -1,0 +1,136 @@
+# Super Dev AI Agent - Git Ignore
+# Protect sensitive information and temporary files
+
+# === SENSITIVE CONFIGURATION ===
+# Never commit these files with real values
+.env
+.env.local
+.env.production
+.env.development
+*.key
+*.pem
+*.p12
+
+# === BACKUP FILES ===
+# Backups may contain sensitive information
+backups/
+*.backup.*
+*backup*
+.backup
+
+# === LOGS & TEMPORARY FILES ===
+*.log
+logs/
+runtime/temp/
+runtime/memory/
+.tmp/
+temp/
+
+# === PYTHON ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# === NODE.JS ===
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.node_repl_history
+
+# === IDE & EDITOR FILES ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# === PROJECT SPECIFIC ===
+# User projects (these should be in separate repositories)
+projects/*/
+!projects/.gitkeep
+
+# Local configuration overrides
+config/local/
+local.json
+*.local.json
+
+# === BUILD ARTIFACTS ===
+build/
+dist/
+*.egg-info/
+.eggs/
+*.wheel
+
+# === CACHE ===
+.cache/
+.parcel-cache/
+.next/
+.nuxt/
+.vuepress/dist
+
+# === TESTING ===
+.nyc_output/
+coverage/
+.jest/
+
+# === OS GENERATED FILES ===
+# macOS
+.AppleDouble
+.LSOverride
+Icon?
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msm
+*.msp
+*.lnk
+
+# === CLAUDE CODE SPECIFIC ===
+.claude/
+.cursor/
+*.claude
+
+# === MCP SERVERS (compiled) ===
+*.wasm
+*.so
+*.dll
+
+# === DOCUMENTATION BUILD ===
+docs/_build/
+site/
+
+# Keep template files
+!*.template
+!*.example
+!.gitkeep

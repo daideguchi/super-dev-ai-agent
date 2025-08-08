@@ -1,0 +1,212 @@
+{
+  "mcpServers": {
+    "brave-search": {
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-brave-search"
+      ],
+      "command": "npx",
+      "description": "Brave Search - Web Search API",
+      "env": {
+        "BRAVE_API_KEY": "${BRAVE_API_KEY}"
+      }
+    },
+    "context7": {
+      "args": [
+        "-y",
+        "@upstash/context7-mcp"
+      ],
+      "command": "npx",
+      "description": "Context7 - Real-time API Documentation"
+    },
+    "deepwiki": {
+      "description": "DeepWiki - AI-powered codebase context and answers for 30,000+ GitHub repositories",
+      "serverUrl": "https://mcp.deepwiki.com/mcp",
+      "transport": "http"
+    },
+    "gemini-custom": {
+      "args": [
+        "/Users/dd/Desktop/1_dev/coding-rule2/scripts/mcp/gemini_mcp_server.py"
+      ],
+      "command": "python3",
+      "description": "Google Gemini AI - Infrastructure",
+      "env": {
+        "GEMINI_API_KEY": "${GEMINI_API_KEY}"
+      }
+    },
+    "o3": {
+      "args": [
+        "o3-search-mcp"
+      ],
+      "command": "npx",
+      "description": "OpenAI o3 Search - Infrastructure",
+      "env": {
+        "OPENAI_API_KEY": "${OPENAI_API_KEY}",
+        "REASONING_EFFORT": "medium",
+        "SEARCH_CONTEXT_SIZE": "medium"
+      },
+      "type": "stdio"
+    },
+    "postgres": {
+      "args": [
+        "/Users/dd/Desktop/1_dev/coding-rule2/scripts/mcp/postgres_mcp_server.py"
+      ],
+      "command": "python3",
+      "description": "PostgreSQL Direct Connection - Infrastructure",
+      "env": {
+        "DATABASE_URL": "${POSTGRES_CONNECTION_STRING}",
+        "POSTGRES_DB": "postgres",
+        "POSTGRES_HOST": "aws-0-ap-northeast-1.pooler.supabase.com",
+        "POSTGRES_PASSWORD": "${SUPABASE_SECRET_KEY}",
+        "POSTGRES_USER": "postgres.hetcpqtsineqaopnnvtn"
+      }
+    },
+    "supabase": {
+      "args": [
+        "/Users/dd/Desktop/1_dev/coding-rule2/scripts/mcp/supabase_mcp_server.py"
+      ],
+      "command": "python3",
+      "description": "Supabase Database Integration - Infrastructure",
+      "env": {
+        "SUPABASE_KEY": "${SUPABASE_ANON_KEY}",
+        "SUPABASE_SECRET_KEY": "${SUPABASE_SECRET_KEY}",
+        "SUPABASE_URL": "${SUPABASE_URL}"
+      }
+    },
+    "google-drive": {
+      "command": "mcp-google-drive",
+      "args": [],
+      "description": "Google Drive - File Storage and Management API",
+      "env": {
+        "GOOGLE_CLIENT_ID": "${GOOGLE_CLIENT_ID}",
+        "GOOGLE_CLIENT_SECRET": "${GOOGLE_CLIENT_SECRET}",
+        "GOOGLE_PROJECT_ID": "youtube-ai-consultant"
+      }
+    },
+    "serena": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/oraios/serena",
+        "serena",
+        "start-mcp-server"
+      ],
+      "description": "Serena - Coding Agent Toolkit for Semantic Code Retrieval and Editing",
+      "env": {}
+    },
+    "desktop-commander": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@wonderwhy-er/desktop-commander"
+      ],
+      "description": "Desktop Commander - Terminal and File System Control",
+      "env": {}
+    },
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp"
+      ],
+      "description": "Microsoft Playwright - Browser Automation and Testing",
+      "env": {}
+    },
+    "fetch": {
+      "command": "uvx",
+      "args": [
+        "mcp-server-fetch"
+      ],
+      "description": "MCP Fetch - Web Content Retrieval and Conversion (Python)",
+      "env": {}
+    },
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "@modelcontextprotocol/server-filesystem"
+      ],
+      "description": "Anthropic Filesystem - Secure File Operations",
+      "env": {}
+    },
+    "github": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-github"
+      ],
+      "description": "GitHub - Repository Management and Code Collaboration",
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "${GITHUB_TOKEN}"
+      }
+    },
+    "memory": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-memory"
+      ],
+      "description": "Memory - Knowledge Graph-based Persistent Memory System",
+      "env": {}
+    },
+    "slack": {
+      "args": [
+        "/Users/dd/Desktop/1_dev/coding-rule2/scripts/mcp/slack_mcp_server.py"
+      ],
+      "command": "python3",
+      "description": "Slack Integration - Infrastructure",
+      "env": {
+        "SLACK_BOT_TOKEN": "${SLACK_BOT_TOKEN}",
+        "SLACK_APP_TOKEN": "${SLACK_APP_TOKEN}"
+      }
+    },
+    "jinsei-no-michishirube-mcp": {
+      "args": [
+        "projects/jinsei_no_michishirube/mcp/server.py"
+      ],
+      "command": "python3",
+      "description": "Jinsei no Michishirube Project MCP Server",
+      "env": {
+        "PROJECT_NAME": "jinsei_no_michishirube"
+      }
+    },
+    "post-tool-mcp": {
+      "args": [
+        "projects/post_tool/mcp/server.py"
+      ],
+      "command": "python3",
+      "description": "Post Tool Project MCP Server",
+      "env": {
+        "PROJECT_NAME": "post_tool"
+      }
+    },
+    "test-mlops-project-mcp": {
+      "args": [
+        "projects/test-mlops-project/mcp/server.py"
+      ],
+      "command": "python3",
+      "description": "Test MLOps Project MCP Server",
+      "env": {
+        "PROJECT_NAME": "test-mlops-project"
+      }
+    },
+    "udemy-mcp": {
+      "args": [
+        "projects/udemy/mcp/server.py"
+      ],
+      "command": "python3",
+      "description": "Udemy Project MCP Server",
+      "env": {
+        "PROJECT_NAME": "udemy"
+      }
+    },
+    "youtube-ai-consultant-mcp": {
+      "args": [
+        "projects/youtube-ai-consultant/mcp/server.py"
+      ],
+      "command": "python3",
+      "description": "YouTube AI Consultant Project MCP Server",
+      "env": {
+        "PROJECT_NAME": "youtube-ai-consultant"
+      }
+    }
+  }
+}
